@@ -1,8 +1,14 @@
-### Hi there 👋
+# David Baker Effendi
 
-I'm a senior software engineer @ [Brokk](https://brokk.ai) and a PhD graduate @ [Stellenbosch University](http://www.sun.ac.za/english) 
+I’m a senior software engineer at [Brokk](https://brokk.ai), building open-source, multi-language code intelligence for AI coding agents.
 
-- 🔭 Past contributor of [Joern](https://joern.io), now building the static analysis for [Brokk](https://brokk.ai) with Tree Sitter
-- 👯 I’m looking to collaborate on partial/on-demand static program analysis
-- 📫 How to reach me: Check my socials on [my website](https://davidbakereffendi.github.io)
-- 😄 Pronouns: he/him
+My work focuses on static program analysis, semantic code navigation, program verification, and developer tooling. Brokk’s code-intelligence stack is exposed through a Rust crate, CLI, MCP server, and language server, with an S-expression query language for structural and semantic code queries.
+
+Previously, I contributed to [Joern](https://joern.io) and completed a PhD in computer science at [Stellenbosch University](https://www.sun.ac.za/english), researching scalable and language-independent static analysis.
+
+I’m particularly interested in partial and on-demand analysis, incremental program analysis, type and usage resolution, and making coding agents reason more precisely about large codebases.
+
+## Links
+
+- [Personal website](https://davidbakereffendi.github.io)
+- [Brokk](https://brokk.ai)
